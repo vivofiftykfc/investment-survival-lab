@@ -1,0 +1,9 @@
+node_modules/
+dist/
+.vercel/
+coverage/
+*.local
+*.log
+*.tsbuildinfo
+vite.config.js
+vite.config.d.ts
